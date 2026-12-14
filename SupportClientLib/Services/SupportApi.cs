@@ -1,5 +1,6 @@
-using IKP.Client.Api;
-using IKP.Client.Api.Models;
+using IKP.Client.Api.Models.Requests.Query;
+using IKP.Client.Api.Models.Responses.Query;
+using IKP.Client.Api.Services;
 using IKP.Client.Support.Models.Requests;
 using IKP.Client.Support.Models.Responses;
 
